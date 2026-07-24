@@ -1,0 +1,36 @@
+{
+  "n_total": 72,
+  "n_official": 39,
+  "n_reshuffled": 23,
+  "n_unstated": 10,
+  "official_mean": 81.53846153846153,
+  "official_median": 81.2,
+  "official_sd": 5.41821126944344,
+  "official_min": 61.08,
+  "official_max": 93.0,
+  "reshuffled_mean": 97.54782608695652,
+  "reshuffled_median": 98.7,
+  "reshuffled_sd": 3.118838589955823,
+  "reshuffled_min": 89.54,
+  "reshuffled_max": 99.93,
+  "unstated_mean": 87.55600000000001,
+  "mannwhitney_U": 5.0,
+  "mannwhitney_p": 1.0771010811014643e-10,
+  "cliffs_delta": -0.9888517279821628,
+  "rank_biserial": 0.9888517279821628,
+  "point_biserial_r": 0.8579476617234518,
+  "point_biserial_p": 5.242910994785547e-19,
+  "fisher_table": [
+    [
+      2,
+      37
+    ],
+    [
+      21,
+      2
+    ]
+  ],
+  "fisher_p": 3.1564373569876833e-12,
+  "chi2_3band": 50.57227796358231,
+  "chi2_p": 1.0432043073327629e-11
+}

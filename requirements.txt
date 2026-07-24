@@ -1,0 +1,8 @@
+# Exact versions used for the results in the paper (Python 3.12.3).
+# scikit-learn is pinned because tree/boosting implementations change the
+# reported numbers slightly across versions; pin it to reproduce exactly.
+scikit-learn==1.8.0
+numpy==2.4.4
+scipy==1.17.1
+pandas>=2.2
+matplotlib>=3.8

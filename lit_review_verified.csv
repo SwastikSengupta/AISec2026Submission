@@ -1,0 +1,73 @@
+study,year,model,accuracy_pct,protocol,source
+Tavallaee et al.,2009,NB Tree,82.02,official,Tavallaee 2009; via arXiv:1901.10933
+Tavallaee et al.,2009,Random Tree,81.59,official,Tavallaee 2009; via arXiv:1901.10933
+Tavallaee et al.,2009,J48,81.05,official,Tavallaee 2009; via arXiv:1901.10933
+Tavallaee et al.,2009,Random Forest,80.67,official,Tavallaee 2009; via arXiv:1901.10933
+Tavallaee et al.,2009,MLP,77.41,official,Tavallaee 2009; via arXiv:1901.10933
+Bajaj & Arora,2013,Feature-selection + classifier,82.32,official,via arXiv:1901.10933 [8]
+Ibrahim et al.,2013,SOM-ANN (binary),75.49,official,via arXiv:1901.10933 [9]
+Ingre & Yadav,2015,ANN (binary),79.9,official,via arXiv:1901.10933 [10]
+Ingre & Yadav,2015,ANN (multiclass),81.2,official,via arXiv:1901.10933 [10]
+Yin et al.,2017,RNN-IDS (binary),83.28,official,arXiv:1808.05633
+Pervez & Farid,2014,SVM ensemble (preproc.),84.84,official,via arXiv:1901.10933 [15]
+Illy et al.,2019,Voting ensemble,83.83,official,arXiv:1901.10933 (KDDTest+)
+Tang et al.,2016,DNN (6 feat),75.75,official,arXiv:1808.05633; PMC8233218
+Shone et al.,2018,NDAE (5-class),85.42,official,arXiv:1808.05633 (training-data caveat)
+Zhang et al.,2020,Autoencoder-DNN,79.74,official,arXiv:2306.06366
+Wang et al.,2022,Industrial IDS,84.25,official,Sci.Rep. s41598-026-38317-w (KDDTest+)
+Gao et al.,2020,DNN baseline,88.34,official,"arXiv:2010.07803 Table XI (22,544 records)"
+Devarakonda et al.,2022,Random Forest,83.33,official,Sci.Rep. s41598-026-38317-w
+Devarakonda et al.,2022,Decision Tree,82.02,official,Sci.Rep. s41598-026-38317-w
+Devarakonda et al.,2022,MLP,81.2,official,Sci.Rep. s41598-026-38317-w
+Devarakonda et al.,2022,Stacked AE,78.21,official,Sci.Rep. s41598-026-38317-w
+Sapre et al.,2019,ANN,78.51,official,arXiv:1912.13204 Table VI
+Sapre et al.,2019,Random Forest,74.41,official,arXiv:1912.13204 Table VI
+Sapre et al.,2019,Naive Bayes,61.08,official,arXiv:1912.13204 Table VI
+Choudhary & Kesswani,2020,"DNN (1 layer, binary)",80.1,official,via ResearchGate 371117572
+Choudhary & Kesswani,2020,"DNN (5 layer, multiclass)",78.5,official,via ResearchGate 371117572
+Yang et al.,2019,ICVAE-DNN,85.97,official,via ResearchGate 371117572
+Javaid et al.,2016,Self-taught learning (2-class),88.39,official,STL on NSL-KDD KDDTest+
+Javaid et al.,2016,Self-taught learning (5-class),79.1,official,STL on NSL-KDD KDDTest+
+Rueda et al. (ref),2025,Denoising autoencoder,88.0,official,Electrica; via ResearchGate 346228795
+Rueda et al.,2025,Enhanced LSTM,93.0,official,Electrica (KDDTest+ instances)
+XGBoost study,2021,XGBoost (KDDTest+.arff),88.64,official,via ResearchGate 347056081
+This work,2026,Random Forest,77.12,official,this paper
+This work,2026,Gradient Boosting,80.39,official,this paper
+This work,2026,Ensemble (RF+IF+GB),79.84,official,this paper
+Issa et al.,2022,CNN-LSTM,99.02,reshuffled,Sci.Rep. s41598-024-79001-1 (no held-out split)
+NIDS-DL,2022,CNN,98.63,reshuffled,"arXiv:2208.02094 (12-feature, non-held-out)"
+NIDS-DL,2022,DNN,98.53,reshuffled,arXiv:2208.02094
+NIDS-DL,2022,RNN,98.13,reshuffled,arXiv:2208.02094
+NIDS-DL,2022,LSTM,98.04,reshuffled,arXiv:2208.02094
+NIDS-DL,2022,GRU,97.78,reshuffled,arXiv:2208.02094
+Maddu & Rao,2023,DL-SDN,98.88,reshuffled,via Sci.Rep. comprehensive eval
+Dzisi et al.,2023,RNN-LSTM (70/30 custom),89.63,reshuffled,Sci.Rep. s41598-024-79001-1
+Abu Al-Haija et al.,2021,Ensemble Boosted Trees,99.1,reshuffled,ScienceDirect S1546221824000134 (custom 67313/9711)
+Acharya et al.,2023,CNN-LSTM (AMI),99.79,reshuffled,ASTESJ 090107 (cross-layer)
+Acharya et al.,2023,CNN-BiLSTM (merged train+test),99.83,reshuffled,ASTESJ 090107 (explicit merge)
+Salih et al.,2024,Shallow model (4 features),98.92,reshuffled,PMC10807775 (non-held-out)
+LS-SVM study,2025,LS-SVM (exhaustive feat-sel),99.3,reshuffled,Sci.Rep. s41598-025-95621-7
+WASET study,2024,SVM,98.97,reshuffled,WASET IJCEACIE 2024 (custom split)
+WASET study,2024,Random Forest,99.83,reshuffled,WASET IJCEACIE 2024 (custom split)
+Multi-dataset IDS,2023,XGBoost (combined),99.91,reshuffled,arXiv:2312.01941 (combined datasets)
+Multi-dataset IDS,2023,Random Forest (combined),99.93,reshuffled,arXiv:2312.01941 (combined datasets)
+Dhaliwal et al.,2018,XGBoost,98.7,reshuffled,via arXiv:2312.01941
+Meta-model (Agri 4.0),2024,XGBoost+RF+DT stack,96.37,reshuffled,via ResearchGate 340687919
+Preprints 202407,2024,ANN,89.54,reshuffled,Preprints.org 202407.0029
+Preprints 202407,2024,SVM (RBF),94.7,reshuffled,Preprints.org 202407.0029
+Preprints 202407,2024,RNN,91.8,reshuffled,Preprints.org 202407.0029
+Truong et al.,2022,BiGAN one-class,91.12,official,arXiv:2202.01332 Table 5 (KDDTest+)
+CMC enhanced-RF study,2024,Enhanced Random Forest,78.47,official,CMC v78n2 55548 (KDDTest+; train 99.72)
+Ieracitano et al.,2020,Autoencoder,84.21,official,via arXiv:2202.01332 Table 6
+Yin et al.,2017,RNN-IDS (multiclass),81.29,official,arXiv:1808.05633
+Bin et al.,2023,ADFCNN-BiLSTM,98.27,reshuffled,Sci.Rep. s41598-026-38317-w (NSL-KDD)
+Tang et al.,2018,GRU-RNN,89.0,unstated,eprints.whiterose 141101 / arXiv:1803.06818
+XAI-IDS,2026,CNN,99.0,unstated,arXiv:2602.13271
+XAI-IDS,2026,LSTM,99.0,unstated,arXiv:2602.13271
+Schroeder et al. (DRL-GAN),2023,DRL (proposed),89.51,unstated,arXiv:2301.03368 Table V
+Schroeder et al. (DRL-GAN),2023,Logistic Regression,87.0,unstated,arXiv:2301.03368 Table V
+Schroeder et al. (DRL-GAN),2023,Decision Tree,84.07,unstated,arXiv:2301.03368 Table V
+Schroeder et al. (DRL-GAN),2023,MLP,80.54,unstated,arXiv:2301.03368 Table V
+Peafowl-FS study,2024,Decision Tree + FS,84.82,unstated,IJCNC 16(1); arXiv:2402.02052
+Peafowl-FS study,2024,Neural Network + FS,82.24,unstated,IJCNC 16(1); arXiv:2402.02052
+Peafowl-FS study,2024,KNN + FS,80.38,unstated,IJCNC 16(1); arXiv:2402.02052

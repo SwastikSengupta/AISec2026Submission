@@ -1,0 +1,8 @@
+# raw datasets are fetched by data/download.sh (third-party, not redistributed here)
+data/*.txt
+data_unsw/
+__pycache__/
+*.pyc
+.DS_Store
+!data/download.sh
+!data/README.md

@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "cpu": "Intel Xeon @ 2.80GHz",
+    "threads": 1,
+    "ram_gb": 3.9,
+    "os": "Linux 6.18",
+    "python": "3.12.3",
+    "sklearn": "1.8.0",
+    "numpy": "2.4.4"
+  },
+  "single_sample_ms": {
+    "p50_mean": 24.70737879999092,
+    "p50_sd": 0.0578381858003992,
+    "p95_mean": 26.605350779991568,
+    "p95_sd": 0.33474231061387083,
+    "p99_mean": 28.24399855396723,
+    "p99_sd": 0.5307247245703804,
+    "mean_ms": 24.98034360409988,
+    "n_per_run": 2000,
+    "runs": 5,
+    "warm": true,
+    "caching": "none (fresh call per sample)"
+  },
+  "batched_throughput_rec_per_s": {
+    "mean": 36954.56751671191,
+    "sd": 138.54625336933245,
+    "n_records": 22544,
+    "runs": 5
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "standard_seed42_pca20": {
+    "C_marginal": 0.007,
+    "S_novel": 0.408,
+    "S_inlier": 0.891,
+    "F_hi": 0.846,
+    "F_lo": 0.214
+  },
+  "minmax_seed42_pca20": {
+    "C_marginal": 0.008,
+    "S_novel": 0.397,
+    "S_inlier": 0.866,
+    "F_hi": 0.846,
+    "F_lo": 0.271
+  },
+  "standard_seed7_pca30": {
+    "C_marginal": 0.004,
+    "S_novel": 0.353,
+    "S_inlier": 0.89,
+    "F_hi": 0.847,
+    "F_lo": 0.163
+  }
+}

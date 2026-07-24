@@ -1,0 +1,346 @@
+{
+  "per_family": [
+    {
+      "family": "apache2",
+      "category": "DoS",
+      "train_count": 0,
+      "test_count": 737,
+      "recall": 0.8331071913161465,
+      "novel": true
+    },
+    {
+      "family": "back",
+      "category": "DoS",
+      "train_count": 956,
+      "test_count": 359,
+      "recall": 0.9749303621169917,
+      "novel": false
+    },
+    {
+      "family": "buffer_overflow",
+      "category": "U2R",
+      "train_count": 30,
+      "test_count": 20,
+      "recall": 0.25,
+      "novel": false
+    },
+    {
+      "family": "ftp_write",
+      "category": "R2L",
+      "train_count": 8,
+      "test_count": 3,
+      "recall": 0.3333333333333333,
+      "novel": false
+    },
+    {
+      "family": "guess_passwd",
+      "category": "R2L",
+      "train_count": 53,
+      "test_count": 1231,
+      "recall": 0.0,
+      "novel": false
+    },
+    {
+      "family": "httptunnel",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 133,
+      "recall": 0.08270676691729323,
+      "novel": true
+    },
+    {
+      "family": "imap",
+      "category": "R2L",
+      "train_count": 11,
+      "test_count": 1,
+      "recall": 0.0,
+      "novel": false
+    },
+    {
+      "family": "ipsweep",
+      "category": "Probe",
+      "train_count": 3599,
+      "test_count": 141,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "land",
+      "category": "DoS",
+      "train_count": 18,
+      "test_count": 7,
+      "recall": 0.8571428571428571,
+      "novel": false
+    },
+    {
+      "family": "loadmodule",
+      "category": "U2R",
+      "train_count": 9,
+      "test_count": 2,
+      "recall": 0.5,
+      "novel": false
+    },
+    {
+      "family": "mailbomb",
+      "category": "DoS",
+      "train_count": 0,
+      "test_count": 293,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "mscan",
+      "category": "Probe",
+      "train_count": 0,
+      "test_count": 996,
+      "recall": 0.4407630522088353,
+      "novel": true
+    },
+    {
+      "family": "multihop",
+      "category": "R2L",
+      "train_count": 7,
+      "test_count": 18,
+      "recall": 0.1111111111111111,
+      "novel": false
+    },
+    {
+      "family": "named",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 17,
+      "recall": 0.11764705882352941,
+      "novel": true
+    },
+    {
+      "family": "neptune",
+      "category": "DoS",
+      "train_count": 41214,
+      "test_count": 4657,
+      "recall": 0.9995705389735882,
+      "novel": false
+    },
+    {
+      "family": "nmap",
+      "category": "Probe",
+      "train_count": 1493,
+      "test_count": 73,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "perl",
+      "category": "U2R",
+      "train_count": 3,
+      "test_count": 2,
+      "recall": 0.0,
+      "novel": false
+    },
+    {
+      "family": "phf",
+      "category": "R2L",
+      "train_count": 4,
+      "test_count": 2,
+      "recall": 0.5,
+      "novel": false
+    },
+    {
+      "family": "pod",
+      "category": "DoS",
+      "train_count": 201,
+      "test_count": 41,
+      "recall": 0.926829268292683,
+      "novel": false
+    },
+    {
+      "family": "portsweep",
+      "category": "Probe",
+      "train_count": 2931,
+      "test_count": 157,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "processtable",
+      "category": "DoS",
+      "train_count": 0,
+      "test_count": 685,
+      "recall": 0.17664233576642335,
+      "novel": true
+    },
+    {
+      "family": "ps",
+      "category": "U2R",
+      "train_count": 0,
+      "test_count": 15,
+      "recall": 0.13333333333333333,
+      "novel": true
+    },
+    {
+      "family": "rootkit",
+      "category": "U2R",
+      "train_count": 10,
+      "test_count": 13,
+      "recall": 0.0,
+      "novel": false
+    },
+    {
+      "family": "saint",
+      "category": "Probe",
+      "train_count": 0,
+      "test_count": 319,
+      "recall": 0.9905956112852664,
+      "novel": true
+    },
+    {
+      "family": "satan",
+      "category": "Probe",
+      "train_count": 3633,
+      "test_count": 735,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "sendmail",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 14,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "smurf",
+      "category": "DoS",
+      "train_count": 2646,
+      "test_count": 665,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "snmpgetattack",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 178,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "snmpguess",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 331,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "sqlattack",
+      "category": "U2R",
+      "train_count": 0,
+      "test_count": 2,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "teardrop",
+      "category": "DoS",
+      "train_count": 892,
+      "test_count": 12,
+      "recall": 1.0,
+      "novel": false
+    },
+    {
+      "family": "udpstorm",
+      "category": "DoS",
+      "train_count": 0,
+      "test_count": 2,
+      "recall": 1.0,
+      "novel": true
+    },
+    {
+      "family": "warezmaster",
+      "category": "R2L",
+      "train_count": 20,
+      "test_count": 944,
+      "recall": 0.2129237288135593,
+      "novel": false
+    },
+    {
+      "family": "worm",
+      "category": "DoS",
+      "train_count": 0,
+      "test_count": 2,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "xlock",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 9,
+      "recall": 0.0,
+      "novel": true
+    },
+    {
+      "family": "xsnoop",
+      "category": "R2L",
+      "train_count": 0,
+      "test_count": 4,
+      "recall": 0.25,
+      "novel": true
+    },
+    {
+      "family": "xterm",
+      "category": "U2R",
+      "train_count": 0,
+      "test_count": 13,
+      "recall": 0.15384615384615385,
+      "novel": true
+    }
+  ],
+  "shift_axis": {
+    "novel_families": 17,
+    "novel_test_instances": 3750,
+    "novel_recall": 0.4026666666666667,
+    "seen_families": 20,
+    "seen_test_instances": 9083,
+    "seen_recall": 0.7754046020037433,
+    "novel_family_names": [
+      "apache2",
+      "httptunnel",
+      "mailbomb",
+      "mscan",
+      "named",
+      "processtable",
+      "ps",
+      "saint",
+      "sendmail",
+      "snmpgetattack",
+      "snmpguess",
+      "sqlattack",
+      "udpstorm",
+      "worm",
+      "xlock",
+      "xsnoop",
+      "xterm"
+    ]
+  },
+  "imbalance_axis": {
+    "spearman_logtrain_recall": 0.7713512715118587,
+    "p": 6.831133316605685e-05,
+    "n_seen": 20
+  },
+  "category": {
+    "DoS": {
+      "train": 45927
+    },
+    "Probe": {
+      "train": 11656
+    },
+    "R2L": {
+      "train": 995
+    },
+    "U2R": {
+      "train": 52
+    }
+  }
+}
